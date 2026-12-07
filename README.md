@@ -19,4 +19,4 @@ I'm a 2nd-year CSE student at Marmara University. I enjoy building basic algorit
 
 ## 🎮 Beyond Coding
 
-I love story-rich games like *God of War Series* and *Red Dead Redemption 2*, co-op survival games like *Sons of the Forest*, Minecraft and some strategy games like *Mount & Blade II : Bannerlord*. Also I occasionally set up *Minecraft* servers.
+I love story-rich games like *God of War Series* and *Red Dead Redemption 2*, co-op survival games like *Sons of the Forest* and some strategy games like *Mount & Blade II: Bannerlord*. Also I occasionally set up *Minecraft* servers.
