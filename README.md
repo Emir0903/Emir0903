@@ -5,9 +5,9 @@ I'm a 2nd-year CSE student at Marmara University. I enjoy building basic algorit
 ## 🚀 Projects
 
 - **[Ghost Hunter Inc.](https://github.com/Frext/javafx-group-project)** — 2D desktop game built with Java & JavaFX as a 3-person team (OOP final project).
-- **Boids Simulation** — Flocking simulation in C (Data Structures course project).
-- **Inverted Pendulum Simulation** — Physics simulation in Python, solved with RK4 and visualized with pygame.
-- **Predator–Prey Model** — Population dynamics model solved and plotted in MATLAB.
+- **[Boids Simulation](https://github.com/Emir0903/Boids)** — Flocking simulation in C (Data Structures course project).
+- **[Inverted Pendulum Simulation](https://github.com/Emir0903/inverted_pendulum_simulation)** — Physics simulation in Python, solved with RK4 and visualized with pygame.
+- **[Predator–Prey Model](https://github.com/Emir0903/predator_prey_model)** — Population dynamics model solved and plotted in MATLAB.
 - **[C_Projects](https://github.com/Emir0903/C_Projects)** — Classic problems in C: N-Queens (backtracking), Tower of Hanoi, a chemical formula parser using stacks, queue/stack implementations, and a terminal Snake game.
 
 ## 🛠️ Tools & Languages I Use
