@@ -1,6 +1,6 @@
 # Hi there, I'm Emir 👋
 
-I'm a 2nd-year CSE student at Marmara University. I enjoy building basic algorithms, simulations and small games from data structure in C to physics simulations in Pyhton and MATLAB.
+I'm a 2nd-year CSE student at Marmara University. I enjoy building basic algorithms, simulations and small games from data structures in C to physics simulations in Python and MATLAB.
 
 ## 🚀 Projects
 
@@ -15,3 +15,4 @@ I'm a 2nd-year CSE student at Marmara University. I enjoy building basic algorit
 ![MATLAB](https://img.shields.io/badge/MATLAB-%230076A8.svg?style=for-the-badge&logo=mathworks&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
