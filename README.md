@@ -1,19 +1,17 @@
 # Hi there, I'm Emir 👋
 
-I'm a 2nd-year university student learning the fundamentals of programming and engineering. I am not a professional developer yet; I use this GitHub profile mostly as a personal archive to upload my homework, class assignments, and basic algorithm practices.
+I'm a 2nd-year CSE student at Marmara University. I enjoy building basic algorithms , simulations and small games from data structure in C tp physics simulations in Phyton and MatLab.
 
-## 🚀 About My Coding Journey
-- 🎓 **Currently taking:** Data Structures, Numerical Methods, and Differential Equations.
-- 💻 **What you will find here:** My university assignments, basic C programs, and data structure exercises.
-- 🌱 **Currently learning:** Getting better at **C** and **MATLAB**.
-- 🎮 **Beyond Studying:** I love diving into story-rich games like *God of War*, *Red Dead Redemption 2*, and occasionally setting up *Minecraft* servers.
+## 🚀 Projects
+
+- **[Ghost Hunter Inc.](https://github.com/Frext/javafx-group-project)** — 2D desktop game built with Java & JavaFX as a 3-person team (OOP final project). I worked on *[senin kısmın]*.
+- **Boids Simulation** — Flocking simulation in C (Data Structures course project).
+- **Inverted Pendulum Simulation** — Physics simulation in Python, solved with RK4 and visualized with pygame.
+- **Predator–Prey Model** — Population dynamics model solved and plotted in MATLAB.
+- **[C_Projects](https://github.com/Emir0903/C_Projects)** — Classic problems in C: N-Queens (backtracking), Tower of Hanoi, a chemical formula parser using stacks, queue/stack implementations, and a terminal Snake game.
 
 ## 🛠️ Tools & Languages I Use
 ![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-%230076A8.svg?style=for-the-badge&logo=mathworks&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-
-## 📊 GitHub Stats
-<div align="left">
-  <img src="https://github.readme-stats.vercel.app/api?username=Emir0903&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Emir's GitHub Stats" />
-</div>
