@@ -1,10 +1,10 @@
 # Hi there, I'm Emir 👋
 
-I'm a 2nd-year CSE student at Marmara University. I enjoy building basic algorithms , simulations and small games from data structure in C tp physics simulations in Phyton and MatLab.
+I'm a 2nd-year CSE student at Marmara University. I enjoy building basic algorithms, simulations and small games from data structure in C to physics simulations in Pyhton and MATLAB.
 
 ## 🚀 Projects
 
-- **[Ghost Hunter Inc.](https://github.com/Frext/javafx-group-project)** — 2D desktop game built with Java & JavaFX as a 3-person team (OOP final project). I worked on *[senin kısmın]*.
+- **[Ghost Hunter Inc.](https://github.com/Frext/javafx-group-project)** — 2D desktop game built with Java & JavaFX as a 3-person team (OOP final project).
 - **Boids Simulation** — Flocking simulation in C (Data Structures course project).
 - **Inverted Pendulum Simulation** — Physics simulation in Python, solved with RK4 and visualized with pygame.
 - **Predator–Prey Model** — Population dynamics model solved and plotted in MATLAB.
